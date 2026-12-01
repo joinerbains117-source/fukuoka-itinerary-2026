@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>福冈 6 天 5 晚汇总版：2026-12-14 至 12-19</title>
+<meta name="description" content="2026 年 12 月 14 日至 19 日福冈 6 天 5 晚行程：天神两晚、久留米两晚、机场一晚，机场往返、太宰府、久留米、熊本的线路与票价，住宿分段、餐食待定、预算、签证与全部来源。">
+<meta name="theme-color" content="#08131d">
+<style>
+
+/* ===== tokens ===== */
+:root{
+  --sea:#123a52; --sea-deep:#08131d; --paper:#f7f3ea; --surface:#fffdf8;
+  --ink:#16202a; --ink-2:#39434d; --muted:#67707c; --line:#e3dccd; --chip:#f0ebdf;
+  --accent:#a8461a; --accent-soft:#f7e6da; --bar-bg:rgba(247,243,234,.9);
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --shadow:0 1px 2px rgba(18,58,82,.05),0 14px 34px rgba(18,58,82,.07);
+  --r:18px;
+}
+html[data-theme="light"]{color-scheme:light}
+html[data-theme="dark"]{
+  --sea:#9cc3dd; --sea-deep:#050c13; --paper:#0a141d; --surface:#101d28;
+  --ink:#e8eef3; --ink-2:#c3cdd5; --muted:#93a1ad; --line:#20303d; --chip:#16273a;
+  --accent:#f28f57; --accent-soft:#2a1d14; --bar-bg:rgba(10,20,29,.88);
+  --shadow:none; color-scheme:dark;
+}
+@media (prefers-color-scheme: dark){
+  html[data-theme="auto"]{
+    --sea:#9cc3dd; --sea-deep:#050c13; --paper:#0a141d; --surface:#101d28;
+    --ink:#e8eef3; --ink-2:#c3cdd5; --muted:#93a1ad; --line:#20303d; --chip:#16273a;
+    --accent:#f28f57; --accent-soft:#2a1d14; --bar-bg:rgba(10,20,29,.88);
+    --shadow:none; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16.5px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%}
+a{color:var(--sea); text-underline-offset:3px; text-decoration-thickness:1px}
+
+/* ===== hero ===== */
+.hero{
+  position:relative; min-height:100svh; display:grid; place-items:center;
+  padding:88px 22px 104px; overflow:hidden; color:#f5efe3;
+  background:linear-gradient(180deg,#06101a 0%,#0a2032 46%,#123c52 100%);
+  will-change:opacity,transform;
+}
+.hero-art{position:absolute; inset:0; width:100%; height:100%; display:block}
+.hero-in{position:relative; z-index:2; text-align:center; max-width:600px}
+.hero-kicker{margin:0 0 14px; font-size:11.5px; letter-spacing:.34em; color:#a8c4d6; text-transform:uppercase}
+.hero h1{margin:0; font-size:clamp(32px,9.4vw,58px); line-height:1.1; letter-spacing:.02em; font-weight:700}
+.hero h1 em{font-style:normal; color:#f0915a}
+.hero-sub{margin:14px 0 0; font-size:clamp(15px,4.2vw,20px); letter-spacing:.18em; color:#e8dcc6}
+.hero-meta{margin:10px 0 0; font:600 12.5px/1.6 var(--mono); letter-spacing:.06em; color:#9ab6c8}
+.hero-lede{margin:26px auto 0; max-width:460px; font-size:13px; line-height:1.85; color:#c3d2dc}
+.scroll-hint{
+  position:absolute; left:50%; bottom:26px; transform:translateX(-50%); z-index:3;
+  display:flex; align-items:center; gap:8px; color:#a8c4d6; text-decoration:none;
+  font-size:11.5px; letter-spacing:.24em;
+}
+.scroll-hint .chev{width:20px;height:20px; animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(5px);opacity:1}}
+
+/* ===== topbar ===== */
+.topbar{
+  position:sticky; top:0; z-index:60; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  background:var(--bar-bg); border-bottom:1px solid var(--line);
+}
+.topbar.solid{box-shadow:0 6px 20px rgba(8,19,29,.08)}
+.prog{height:2px; background:transparent}
+.prog span{display:block; height:2px; width:0; background:linear-gradient(90deg,var(--sea),var(--accent)); transition:width .12s linear}
+.topbar-in{display:flex; align-items:center; gap:8px; padding:8px 12px}
+.chips{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; flex:1 1 auto; margin:0; padding:0}
+.chips::-webkit-scrollbar{display:none}
+.chips a{
+  flex:0 0 auto; font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px;
+  color:var(--ink-2); text-decoration:none; background:var(--surface); white-space:nowrap;
+}
+.chips a:active{background:var(--chip); color:var(--sea)}
+.theme-btn{
+  flex:0 0 auto; font:inherit; font-size:12px; padding:5px 10px; border-radius:999px; cursor:pointer;
+  border:1px solid var(--line); background:var(--surface); color:var(--muted);
+}
+
+/* ===== layout ===== */
+main{max-width:840px; margin:0 auto; padding:0 0 64px}
+.card,.tl-card,.chain{scroll-margin-top:56px; background:var(--surface); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--shadow)}
+.card{padding:22px 18px; margin:14px 18px}
+h2{font-size:19px; line-height:1.45; margin:0 0 10px; color:var(--sea); font-weight:700}
+h3{font-size:16px; margin:20px 0 8px; color:var(--ink)}
+p{margin:10px 0}
+.eyebrow{font-size:11.5px; letter-spacing:.2em; color:var(--muted); margin:0 0 6px}
+.tl-h{margin:0 0 6px; font-size:18px; color:var(--sea)}
+
+/* ===== band ===== */
+.band{scroll-margin-top:56px; padding:13vh 22px 6vh; max-width:840px; margin:0 auto}
+.band-k{margin:0 0 12px; font-size:11px; letter-spacing:.3em; color:var(--accent); text-transform:uppercase}
+.band-p{margin:0; font-size:clamp(28px,8.6vw,50px); line-height:1.14; letter-spacing:.01em; color:var(--sea); font-weight:700}
+.band:after{content:""; display:block; width:54px; height:2px; margin-top:22px; background:var(--accent); opacity:.85}
+
+/* ===== timeline ===== */
+.timeline{position:relative; padding:6px 18px 8px; max-width:840px; margin:0 auto}
+.timeline:before{content:""; position:absolute; left:46px; top:8px; bottom:24px; width:1px; background:var(--line)}
+.tl-cap{margin:30px 0 6px; padding-left:64px; font-size:12px; letter-spacing:.16em; color:var(--muted)}
+.tl-item{position:relative; display:grid; grid-template-columns:58px 1fr; gap:14px; margin:20px 0}
+.tl-date{position:relative; padding-top:16px; text-align:right}
+.tl-date:after{content:""; position:absolute; right:-6px; top:24px; width:9px; height:9px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px var(--paper)}
+.tl-d{display:block; font:700 15px/1.2 var(--mono); color:var(--sea); letter-spacing:.02em}
+.tl-w{display:block; font-size:11.5px; color:var(--muted)}
+.tl-card{padding:18px 16px; min-width:0}
+
+/* ===== stops ===== */
+.stops-wrap{margin-top:8px}
+.stops-legend{margin:0; font-size:11px; letter-spacing:.14em; color:var(--muted); padding-bottom:6px; border-bottom:1px solid var(--line)}
+.chains-cap{grid-column:1/-1; margin:0 0 2px; font-size:12.5px; color:var(--muted)}
+.stops{list-style:none; margin:8px 0 0; padding:0}
+.stop{display:grid; grid-template-columns:62px 1fr; gap:12px; padding:12px 0; border-top:1px solid var(--line)}
+.stop:first-child{border-top:0; padding-top:4px}
+.stop-t{margin:0}
+.stop-t time{font:600 14.5px/1.6 var(--mono); color:var(--ink-2); letter-spacing:.02em}
+.stop.key .stop-t time{display:inline-block; padding:1px 7px; border:1.5px solid var(--accent); border-radius:8px; color:var(--accent); background:var(--accent-soft)}
+.stop-what{margin:0; font-weight:600; font-size:15.5px; line-height:1.6}
+.stop-how{margin:3px 0 0; font-size:14px; line-height:1.7; color:var(--ink-2); display:flex; gap:8px; align-items:flex-start}
+.stop-cost{margin:5px 0 0; font:600 13.5px/1.5 var(--mono); color:var(--accent); overflow-wrap:anywhere}
+.ico{flex:0 0 auto; margin-top:2px; width:20px; height:20px; border-radius:50%; display:grid; place-items:center;
+  font-size:11px; line-height:1; color:var(--sea); border:1px solid var(--line); background:var(--chip)}
+
+/* ===== rail chains ===== */
+.chains{display:grid; gap:16px; margin:16px 18px 6px}
+.chain{padding:16px 16px 14px; min-width:0}
+.chain-h{margin:0 0 12px; font-size:16px; color:var(--sea); display:flex; align-items:center; gap:8px}
+.chain-h:before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent)}
+.rail{position:relative; padding:2px 0 2px 26px; margin:0 0 10px}
+.rail-svg{position:absolute; left:6px; top:14px; width:12px; height:calc(100% - 34px); display:block}
+.rail-svg line{stroke:var(--sea); stroke-width:1.4; stroke-dasharray:5 5; opacity:.5}
+.node{position:relative; padding:5px 0}
+.dot{position:absolute; left:-25px; top:13px; width:9px; height:9px; border-radius:50%; background:var(--sea); border:2px solid var(--surface); box-shadow:0 0 0 1px var(--sea)}
+.node.end .dot{background:var(--accent); box-shadow:0 0 0 1px var(--accent)}
+.node-t b{display:block; font-size:15px; line-height:1.5}
+.node-t small{display:block; font-size:11px; letter-spacing:.14em; color:var(--muted)}
+.leg{position:relative; padding:4px 0 6px; font:600 13px/1.5 var(--mono); color:var(--accent)}
+.leg-d{margin-right:12px}
+.chain-seg{font-size:13.5px; color:var(--ink-2); margin:2px 0 6px}
+.chain-facts{display:grid; grid-template-columns:auto 1fr; gap:6px 10px; margin:10px 0 0; font-size:13.5px}
+.chain-facts dt{margin:0; font-size:11.5px; letter-spacing:.1em; color:var(--muted)}
+.chain-facts dd{margin:0; color:var(--ink-2); line-height:1.7}
+.chain-line{font-size:13.5px; line-height:1.7; color:var(--ink-2); margin:8px 0 0}
+.chain-note{font-size:13px; line-height:1.7; color:var(--muted); margin:6px 0 0}
+.lbl{display:inline-block; font-size:10.5px; letter-spacing:.14em; padding:1px 7px; margin-right:6px;
+  border:1px solid var(--line); border-radius:999px; color:var(--muted)}
+
+/* ===== tables kept (passes / dusk / lights / budget) ===== */
+.table-wrap{margin:14px 0 6px; overflow:visible}
+table{width:100%; border-collapse:collapse; font-size:14.5px; line-height:1.65}
+thead th{background:var(--chip); color:var(--sea); font-size:13px; font-weight:700; text-align:left; padding:9px 10px; white-space:nowrap}
+tbody td{padding:10px; border-bottom:1px solid var(--line); vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+tbody td:first-child{font-weight:700; color:var(--sea)}
+@media (max-width:560px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tbody tr{border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:10px 0; background:var(--paper)}
+  tbody td{border:0; padding:3px 0; font-size:14.5px}
+  tbody td:first-child{margin-bottom:4px}
+  tbody td:not(:first-child):before{content:attr(data-label) "  "; color:var(--muted); font-size:11.5px; font-weight:600; letter-spacing:.06em}
+  tbody td:empty{display:none}
+}
+
+/* ===== notes, facts, sources ===== */
+.note{border-left:3px solid var(--muted); background:var(--paper); padding:13px 15px; border-radius:0 12px 12px 0; margin:14px 0; font-size:15px}
+.note p{margin:0}
+.note.warn{border-color:var(--accent); background:var(--accent-soft)}
+.note.risk{border-color:#a8382a; background:#f9e7e4}
+.note.info{border-color:var(--sea); background:var(--chip)}
+html[data-theme="dark"] .note.risk{background:#2a1714; border-color:#e09184}
+@media (prefers-color-scheme: dark){ html[data-theme="auto"] .note.risk{background:#2a1714; border-color:#e09184} }
+.takeaway{background:var(--chip); border-left:4px solid var(--sea); border-radius:12px; padding:14px 16px; margin:8px 0; font-size:16px}
+.takeaway p{margin:0}
+.kpi{list-style:none; padding:0; margin:0; display:grid; gap:10px}
+.kpi li{display:grid; grid-template-columns:104px 1fr; grid-template-areas:"k v" "k d"; gap:2px 12px; padding:13px 14px; border:1px solid var(--line); border-radius:14px; background:var(--paper)}
+.kpi .k{grid-area:k; font:700 14.5px/1.5 var(--mono); color:var(--sea); white-space:nowrap}
+.kpi .v{grid-area:v; font-weight:600; font-size:15.5px}
+.kpi .d{grid-area:d; color:var(--muted); font-size:13.5px; line-height:1.6}
+@media (max-width:420px){ .kpi li{grid-template-columns:1fr; grid-template-areas:"k" "v" "d"} }
+.facts{display:grid; grid-template-columns:auto 1fr; gap:8px 16px; margin:16px 0 4px}
+.facts dt{font-weight:700; color:var(--sea); font-size:14.5px}
+.facts dd{margin:0}
+.facts dd small{display:block; color:var(--muted); font-size:12.5px}
+dl dt{font-weight:700; color:var(--sea); margin-top:12px}
+dl dd{margin:2px 0 0}
+.seg dl{display:grid; grid-template-columns:88px 1fr; gap:9px 14px; margin:12px 0 0}
+.seg dl dt{margin:0; font-size:14px}
+.seg dl dd{margin:0; font-size:15px}
+@media (max-width:420px){ .seg dl{grid-template-columns:1fr; gap:2px} .seg dl dt{margin-top:10px} }
+.compare{display:grid; gap:12px; margin:14px 0 4px}
+.compare article{border:1px solid var(--line); border-radius:14px; padding:14px 15px; background:var(--paper)}
+.compare h3{margin:0 0 6px}
+.compare dl{display:grid; grid-template-columns:auto 1fr; gap:6px 12px; margin:0; font-size:14px}
+.compare dt{margin:0; color:var(--muted); white-space:nowrap}
+.pill{display:inline-block; font-size:11.5px; padding:2px 9px; border-radius:999px; background:var(--chip); color:var(--sea); border:1px solid var(--sea); font-weight:700; white-space:nowrap}
+a.c-o,a.c-a{font-size:11.5px; text-decoration:none; padding:0 2px; white-space:nowrap}
+a.c-o{color:var(--sea); border-bottom:1px solid var(--sea)}
+a.c-a{color:var(--accent); border-bottom:1px dotted var(--accent)}
+.nw{white-space:nowrap}
+.badge{display:inline-block; font-size:11px; padding:1px 8px; border-radius:999px; border:1px solid; margin-right:6px; white-space:nowrap; font-weight:600}
+.badge.o{color:var(--sea); border-color:var(--sea); background:var(--chip)}
+.badge.a{color:var(--accent); border-color:var(--accent); background:var(--accent-soft)}
+ol.findings,.todo ol{padding-left:20px}
+ol.src{list-style:none; padding:0; margin:12px 0 0}
+li.s{display:grid; grid-template-columns:26px 1fr; gap:10px; padding:13px 0; border-bottom:1px dashed var(--line)}
+li.s:last-child{border-bottom:0}
+.s-n{font:700 13.5px/1.7 var(--mono); color:var(--sea)}
+.s-t{font-weight:600; overflow-wrap:anywhere}
+.s-m{color:var(--muted); font-size:12.5px; line-height:1.6; margin-top:2px}
+ul.check{list-style:none; padding-left:2px}
+ul.check li{padding-left:26px; position:relative}
+ul.check li:before{content:""; position:absolute; left:0; top:.55em; width:13px; height:13px; border:1.5px solid var(--sea); border-radius:3px}
+
+/* ===== reveal ===== */
+.js .band,.js .tl-item,.js .card,.js .chain{opacity:0; transform:translateY(16px);
+  transition:opacity .75s cubic-bezier(.22,.61,.36,1),transform .75s cubic-bezier(.22,.61,.36,1)}
+.js .in{opacity:1; transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .band,.js .tl-item,.js .card,.js .chain{opacity:1 !important; transform:none !important; transition:none !important}
+  .scroll-hint .chev{animation:none}
+}
+
+/* ===== tablet / desktop ===== */
+@media (min-width:768px){
+  body{font-size:17px}
+  .card{margin:16px 24px; padding:26px 24px}
+  .timeline{padding:6px 24px 8px}
+  .timeline:before{left:56px}
+  .tl-item{grid-template-columns:76px 1fr; gap:20px}
+  .tl-d{font-size:16px}
+  .chains{grid-template-columns:repeat(2,minmax(0,1fr)); margin:16px 24px 6px}
+  .band{padding:16vh 24px 7vh}
+  .stop{grid-template-columns:72px 1fr}
+}
+
+/* ===== print ===== */
+@media print{
+  html{scroll-behavior:auto}
+  body{background:#fff; color:#000; font-size:10.5pt}
+  .hero{min-height:auto; padding:0 0 14pt; background:none; color:#000; display:block; opacity:1 !important; transform:none !important}
+  .hero-art,.scroll-hint,.topbar,.theme-btn{display:none !important}
+  .hero h1{font-size:24pt; color:#000}
+  .hero h1 em{color:#000}
+  .hero-kicker,.hero-sub,.hero-meta,.hero-lede{color:#333}
+  main{max-width:none; padding:0}
+  .band{padding:16pt 0 4pt; break-after:avoid; page-break-after:avoid}
+  .band-p{font-size:17pt; color:#000}
+  .band:after{display:none}
+  .card,.tl-card,.chain{box-shadow:none; border:1px solid #9a9a9a; background:#fff; break-inside:avoid; page-break-inside:avoid; margin:8pt 0; padding:9pt}
+  .tl-item,.chain{break-inside:avoid; page-break-inside:avoid}
+  .tl-date:after{box-shadow:none}
+  .js .band,.js .tl-item,.js .card,.js .chain{opacity:1 !important; transform:none !important}
+  table,thead,tbody,tr,td{display:revert !important}
+  thead{display:table-header-group !important}
+  tbody tr{background:none; border:0; padding:0; margin:0}
+  tbody td{border-bottom:1px solid #bbb; padding:3pt 4pt}
+  tbody td:before{content:none !important}
+  a{color:#000; text-decoration:none}
+  a.c-o,a.c-a{border:0; color:#000}
+  .note,.takeaway,.kpi li{background:#fff; border:1px solid #999}
+}
+
+
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <svg class="hero-art" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17455e"/><stop offset="1" stop-color="#0b2233"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3145"/><stop offset="1" stop-color="#081724"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#f0a061" stop-opacity=".35"/><stop offset="1" stop-color="#f0a061" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="400" height="800" fill="url(#glow)"/>
+    <g fill="#f6e3c4">
+      <circle cx="48" cy="96" r="1.6" opacity=".7"/><circle cx="120" cy="58" r="1.2" opacity=".5"/>
+      <circle cx="205" cy="110" r="1.8" opacity=".65"/><circle cx="286" cy="70" r="1.3" opacity=".45"/>
+      <circle cx="342" cy="132" r="1.5" opacity=".6"/><circle cx="76" cy="176" r="1.1" opacity=".4"/>
+      <circle cx="250" cy="188" r="1.4" opacity=".5"/><circle cx="168" cy="150" r="1" opacity=".35"/>
+      <circle cx="318" cy="212" r="1.2" opacity=".4"/><circle cx="30" cy="232" r="1" opacity=".3"/>
+      <circle cx="372" cy="44" r="1.1" opacity=".35"/><circle cx="92" cy="264" r="1.3" opacity=".38"/>
+    </g>
+    <g fill="#f0a061">
+      <circle cx="300" cy="300" r="2" opacity=".55"/><circle cx="118" cy="322" r="1.7" opacity=".45"/>
+      <circle cx="222" cy="282" r="1.5" opacity=".4"/><circle cx="356" cy="352" r="1.6" opacity=".4"/>
+    </g>
+    <path d="M0,560 C60,538 108,586 168,566 C228,546 268,590 320,572 C356,560 380,574 400,566 L400,800 L0,800 Z" fill="url(#g1)" opacity=".9"/>
+    <path d="M0,632 C56,616 112,654 176,636 C240,618 300,656 352,640 C376,633 390,640 400,636 L400,800 L0,800 Z" fill="url(#g2)" opacity=".95"/>
+    <path d="M0,700 C70,686 130,716 196,702 C262,688 320,716 400,700 L400,800 L0,800 Z" fill="#07121c"/>
+    <path d="M0,566 C60,544 108,592 168,572" stroke="#8fc6d8" stroke-width="1" fill="none" opacity=".25"/>
+    <path d="M0,640 C56,624 112,662 176,644" stroke="#8fc6d8" stroke-width="1" fill="none" opacity=".18"/>
+  </svg>
+  <div class="hero-in">
+    <p class="hero-kicker">自由行行程 · 1 人 · 中等预算</p>
+    <h1>福冈 <em>12.14</em> 至 <em>12.19</em></h1>
+    <p class="hero-sub">6 天 5 晚，三处落脚</p>
+    <p class="hero-meta">2026-12-14 周一 → 2026-12-19 周六</p>
+    <p class="hero-lede">12/14 10:00 落地，12/19 08:30 起飞。天神两晚、久留米两晚、机场一晚，中途搬两次家。每段都写了线路、耗时、票价和换乘点；两个硬节点（进城、赶早班机）给的是实际时刻与最晚出门时间。</p>
+  </div>
+  <a class="scroll-hint" href="#key"><span>向下滚动</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</header>
+<div class="topbar" id="topbar">
+  <div class="prog"><span id="progbar"></span></div>
+  <div class="topbar-in">
+    <nav class="chips" aria-label="章节导航">
+      <a href="#key">关键</a><a href="#d1">每日</a><a href="#go-airport">交通</a><a href="#stay">住宿</a><a href="#eat">餐食</a><a href="#dusk">日落</a><a href="#tips">避坑</a><a href="#budget">预算</a><a href="#visa">签证</a><a href="#practical">实用</a><a href="#todo">待核实</a><a href="#sources">来源</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="切换深浅色">自动</button>
+  </div>
+</div>
+<section class="band"><p class="band-k">2026 年 12 月</p><h2 class="band-p">三处落脚，六天</h2></section><section class="card" id="key"><h2>关键时间点</h2>
+<ul class="kpi">
+<li><span class="k">12/14 10:00</span><span class="v">落地福冈机场（国际线）</span><span class="d">接驳车到国内线，再坐地铁两站进天神，约 11:35 到酒店</span></li>
+<li><span class="k">12/16 上午</span><span class="v">从天神的酒店搬到久留米</span><span class="d">新干线 17 分钟，或在来线 1 小时；行李白天就位</span></li>
+<li><span class="k">12/18 下午</span><span class="v">从久留米搬到机场附近</span><span class="d">新干线回博多，地铁两站到机场</span></li>
+<li><span class="k">12/19 06:15</span><span class="v">打车去国际线，08:30 起飞</span><span class="d">接驳车首班 06:18，赶不上；这一段只能打车</span></li>
+<li><span class="k">约 17:10</span><span class="v">日落</span><span class="d">12 月中旬，五点多就黑，晚饭前的行程按这个时间收</span></li>
+</ul>
+<p class="note info">这次不是「一个据点玩到底」：天神两天、久留米两天、机场一晚，中途搬两次家。搬家的日子都排在白天，晚上不会拖着行李站在车站。</p>
+</section><section class="card"><h2>结论先说</h2>
+<div class="takeaway"><p>三处住宿对应三段行程：<strong>天神</strong>管机场、太宰府、屋台和灯饰；<strong>久留米</strong>管熊本和久留米本身，顺便把住宿成本降下来；<strong>机场最后一晚</strong>只为一件事——12/19 08:30 的飞机不用凌晨从久留米赶。</p></div>
+<p>代价是两次搬家、两次整理行李。如果嫌麻烦，可以把久留米两晚并回博多，代价是熊本那天多 40 分钟单程、住宿费更高；如果只看效率，现在这个分法更顺。</p>
+<p>餐食还没定，这份表里所有餐点都写成「未定」，位置留好了，到时候按当天状态填。</p>
+</section><section class="band" id="d1"><p class="band-k">每日行程 · 12/14–12/19</p><h2 class="band-p">一天一个据点</h2></section><div class="timeline"><p class="tl-cap">前两日：天神落脚，太宰府与屋台</p><div class="tl-item"><div class="tl-date"><span class="tl-d">12/14</span><span class="tl-w">周一</span></div><article class="tl-card"><h3 class="tl-h">落地天神，晚上屋台</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop key"><p class="stop-t"><time>10:00</time></p><div class="stop-b"><p class="stop-what">落地福冈机场（国际线）</p><p class="stop-how"><span class="ico">飞</span>入境、取行李 30–45 分钟</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>10:50</time></p><div class="stop-b"><p class="stop-what">国际线 → 国内线</p><p class="stop-how"><span class="ico">巴</span>免费连络巴士，5 分钟，06:18–23:21 运行</p><p class="stop-cost">免费</p></div></li><li class="stop key"><p class="stop-t"><time>11:10</time></p><div class="stop-b"><p class="stop-what">国内线 → 天神</p><p class="stop-how"><span class="ico">行</span>地铁空港线，11 分钟，两站</p><p class="stop-cost">¥260</p></div></li><li class="stop"><p class="stop-t"><time>11:35</time></p><div class="stop-b"><p class="stop-what">里士满天神西通</p><p class="stop-how"><span class="ico">行</span>步行约 6 分钟，先寄存行李</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>12:30</time></p><div class="stop-b"><p class="stop-what">午餐（未定）</p><p class="stop-how"><span class="ico">行</span>天神地下街一带，选择最多</p><p class="stop-cost">未定</p></div></li><li class="stop"><p class="stop-t"><time>14:00</time></p><div class="stop-b"><p class="stop-what">天神 · 大名一带</p><p class="stop-how"><span class="ico">行</span>步行，逛街与咖啡</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>16:30</time></p><div class="stop-b"><p class="stop-what">栉田神社 · 中洲</p><p class="stop-how"><span class="ico">行</span>步行约 15 分钟，顺路看川端</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>17:15</time></p><div class="stop-b"><p class="stop-what">日落</p><p class="stop-how"><span class="ico">行</span>12 月中旬五点多天黑</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>18:30</time></p><div class="stop-b"><p class="stop-what">中洲屋台（未定）</p><p class="stop-how"><span class="ico">行</span>步行 12 分钟；菜单以拉面、关东煮、串烧为主</p><p class="stop-cost">¥2,000–3,000</p></div></li></ol></div><p class="note">屋台多为现金，第一晚先备好零钱。行李寄存在前台，房间通常 15:00 后才能进。</p></article></div><div class="tl-item"><div class="tl-date"><span class="tl-d">12/15</span><span class="tl-w">周二</span></div><article class="tl-card"><h3 class="tl-h">太宰府半天，晚上天神灯饰</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop key"><p class="stop-t"><time>08:40</time></p><div class="stop-b"><p class="stop-what">西铁福冈（天神）站</p><p class="stop-how"><span class="ico">行</span>特急到西铁二日市，同站换太宰府线</p><p class="stop-cost">约 ¥600（待核实）</p></div></li><li class="stop"><p class="stop-t"><time>09:30</time></p><div class="stop-b"><p class="stop-what">太宰府天满宫</p><p class="stop-how"><span class="ico">行</span>西铁太宰府站步行 5 分钟；本殿已恢复正面参拜</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>11:00</time></p><div class="stop-b"><p class="stop-what">九州国立博物馆</p><p class="stop-how"><span class="ico">行</span>步行 7 分钟，雨天首选</p><p class="stop-cost">¥700</p></div></li><li class="stop"><p class="stop-t"><time>12:30</time></p><div class="stop-b"><p class="stop-what">表参道：梅枝饼、午餐（未定）</p><p class="stop-how"><span class="ico">行</span>步行 8 分钟</p><p class="stop-cost">¥1,000–1,500</p></div></li><li class="stop"><p class="stop-t"><time>14:30</time></p><div class="stop-b"><p class="stop-what">回天神</p><p class="stop-how"><span class="ico">行</span>西铁，约 35 分钟</p><p class="stop-cost">约 ¥600</p></div></li><li class="stop"><p class="stop-t"><time>15:30</time></p><div class="stop-b"><p class="stop-what">天神：咖啡、百货</p><p class="stop-how"><span class="ico">行</span>步行</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>18:00</time></p><div class="stop-b"><p class="stop-what">天神中央公园 灯饰</p><p class="stop-how"><span class="ico">行</span>步行 5 分钟；免费场次以现场公告为准</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>19:30</time></p><div class="stop-b"><p class="stop-what">晚餐（未定）</p><p class="stop-how"><span class="ico">行</span>天神或中洲</p><p class="stop-cost">未定</p></div></li></ol></div><p class="note">住天神的好处这天最明显：去太宰府不用先挤到博多，直接西铁出发。</p></article></div><p class="tl-cap">中两日：久留米做据点，往南去熊本</p><div class="tl-item"><div class="tl-date"><span class="tl-d">12/16</span><span class="tl-w">周三</span></div><article class="tl-card"><h3 class="tl-h">搬到久留米，市内半天</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop"><p class="stop-t"><time>09:30</time></p><div class="stop-b"><p class="stop-what">退房，行李寄存前台</p><p class="stop-how"><span class="ico">行</span>—</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>10:30</time></p><div class="stop-b"><p class="stop-what">天神 → 博多</p><p class="stop-how"><span class="ico">行</span>地铁，5 分钟，两站</p><p class="stop-cost">¥210</p></div></li><li class="stop key"><p class="stop-t"><time>11:00</time></p><div class="stop-b"><p class="stop-what">博多 → 久留米</p><p class="stop-how"><span class="ico">行</span>新干线 17 分钟；在来线约 1 小时</p><p class="stop-cost">¥1,630 / ¥760</p></div></li><li class="stop"><p class="stop-t"><time>11:40</time></p><div class="stop-b"><p class="stop-what">久留米酒店（待确认）</p><p class="stop-how"><span class="ico">行</span>站前步行范围，先放行李</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>13:00</time></p><div class="stop-b"><p class="stop-what">午餐：久留米拉面（未定）</p><p class="stop-how"><span class="ico">行</span>豚骨拉面的发源地</p><p class="stop-cost">约 ¥900</p></div></li><li class="stop"><p class="stop-t"><time>14:00</time></p><div class="stop-b"><p class="stop-what">久留米城跡</p><p class="stop-how"><span class="ico">行</span>步行或巴士</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>15:30</time></p><div class="stop-b"><p class="stop-what">石橋文化センター</p><p class="stop-how"><span class="ico">行</span>巴士约 10 分钟，庭园与美术馆</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>17:15</time></p><div class="stop-b"><p class="stop-what">日落</p><p class="stop-how"><span class="ico">行</span>—</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>18:30</time></p><div class="stop-b"><p class="stop-what">晚餐（未定）</p><p class="stop-how"><span class="ico">行</span>站前一带</p><p class="stop-cost">未定</p></div></li></ol></div><p class="note">久留米本身半天就够，晚上能做的事不多，这天的节奏可以放慢。</p></article></div><div class="tl-item"><div class="tl-date"><span class="tl-d">12/17</span><span class="tl-w">周四</span></div><article class="tl-card"><h3 class="tl-h">熊本一日</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop key"><p class="stop-t"><time>08:30</time></p><div class="stop-b"><p class="stop-what">JR 久留米 → 熊本</p><p class="stop-how"><span class="ico">行</span>九州新干线，约 20 分钟</p><p class="stop-cost">¥2,530</p></div></li><li class="stop"><p class="stop-t"><time>09:30</time></p><div class="stop-b"><p class="stop-what">熊本城</p><p class="stop-how"><span class="ico">行</span>市电到熊本城前，步行 5 分钟</p><p class="stop-cost">¥800</p></div></li><li class="stop"><p class="stop-t"><time>12:00</time></p><div class="stop-b"><p class="stop-what">城彩苑 午餐（未定）</p><p class="stop-how"><span class="ico">行</span>熊本城脚下</p><p class="stop-cost">约 ¥1,500</p></div></li><li class="stop"><p class="stop-t"><time>13:30</time></p><div class="stop-b"><p class="stop-what">上下通 · 熊本熊广场</p><p class="stop-how"><span class="ico">行</span>市电，免费入场</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>16:00</time></p><div class="stop-b"><p class="stop-what">回久留米</p><p class="stop-how"><span class="ico">行</span>新干线，约 20 分钟</p><p class="stop-cost">¥2,530</p></div></li><li class="stop"><p class="stop-t"><time>18:00</time></p><div class="stop-b"><p class="stop-what">晚餐（未定）</p><p class="stop-how"><span class="ico">行</span>久留米站前</p><p class="stop-cost">未定</p></div></li></ol></div><p class="note">从久留米去熊本比从博多近一半，这是把两晚放在久留米最实在的理由。</p></article></div><p class="tl-cap">最后两日：半天收尾，搬去机场</p><div class="tl-item"><div class="tl-date"><span class="tl-d">12/18</span><span class="tl-w">周五</span></div><article class="tl-card"><h3 class="tl-h">久留米半天，搬到机场</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop"><p class="stop-t"><time>09:00</time></p><div class="stop-b"><p class="stop-what">高良大社</p><p class="stop-how"><span class="ico">行</span>巴士约 20 分钟，看筑後川与市区</p><p class="stop-cost">免费</p></div></li><li class="stop"><p class="stop-t"><time>11:30</time></p><div class="stop-b"><p class="stop-what">筑後川 河边</p><p class="stop-how"><span class="ico">行</span>步行</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>12:30</time></p><div class="stop-b"><p class="stop-what">午餐（未定）</p><p class="stop-how"><span class="ico">行</span>久留米站前</p><p class="stop-cost">未定</p></div></li><li class="stop key"><p class="stop-t"><time>14:00</time></p><div class="stop-b"><p class="stop-what">退房 → JR 久留米</p><p class="stop-how"><span class="ico">行</span>新干线回博多，17 分钟</p><p class="stop-cost">¥1,630</p></div></li><li class="stop"><p class="stop-t"><time>15:00</time></p><div class="stop-b"><p class="stop-what">博多 → 福冈机场</p><p class="stop-how"><span class="ico">行</span>地铁，5 分钟，两站</p><p class="stop-cost">¥260</p></div></li><li class="stop"><p class="stop-t"><time>15:40</time></p><div class="stop-b"><p class="stop-what">机场附近酒店（待确认）</p><p class="stop-how"><span class="ico">行</span>国内线一带，步行或接驳车</p><p class="stop-cost">—</p></div></li><li class="stop"><p class="stop-t"><time>18:00</time></p><div class="stop-b"><p class="stop-what">晚餐（未定）</p><p class="stop-how"><span class="ico">行</span>机场国内线餐厅或便利店</p><p class="stop-cost">未定</p></div></li></ol></div><p class="note">最后一晚不要选需要再换乘的地方：第二天 06:15 出门，路越短越好。</p></article></div><div class="tl-item"><div class="tl-date"><span class="tl-d">12/19</span><span class="tl-w">周六</span></div><article class="tl-card"><h3 class="tl-h">08:30 起飞</h3><div class="stops-wrap"><p class="stops-legend">时间 · 安排 · 线路与耗时 · 费用</p><ol class="stops"><li class="stop"><p class="stop-t"><time>05:50</time></p><div class="stop-b"><p class="stop-what">起床</p><p class="stop-how"><span class="ico">行</span>—</p><p class="stop-cost">—</p></div></li><li class="stop key"><p class="stop-t"><time>06:15</time></p><div class="stop-b"><p class="stop-what">打车去国际线</p><p class="stop-how"><span class="ico">行</span>10–15 分钟；接驳车首班 06:18，赶不上</p><p class="stop-cost">¥1,500–2,000</p></div></li><li class="stop"><p class="stop-t"><time>06:35</time></p><div class="stop-b"><p class="stop-what">国际线 值机、安检</p><p class="stop-how"><span class="ico">飞</span>—</p><p class="stop-cost">—</p></div></li><li class="stop key"><p class="stop-t"><time>08:30</time></p><div class="stop-b"><p class="stop-what">起飞</p><p class="stop-how"><span class="ico">飞</span>—</p><p class="stop-cost">—</p></div></li></ol></div><p class="note">这一晚住在机场附近，就是为了把 06:15 这段路压到最短。</p></article></div></div><section class="band" id="go-airport"><p class="band-k">交通 · 机场往返</p><h2 class="band-p">落地，起飞</h2></section><section class="card"><h2>两个硬节点</h2>
+<p>进城这段是「接驳车 + 地铁」，离境这段是「打车」，两次都不复杂，但各有一次不能错过的时刻。</p>
+<div class="stops-wrap"><p class="stops-legend">时间 · 做什么 · 线路与耗时 · 票价</p><ol class="stops">
+<li class="stop key"><p class="stop-t"><time>10:00</time></p><div class="stop-b"><p class="stop-what">落地，入境取行李</p><p class="stop-how"><span class="ico">飞</span>国际线到达厅，30–45 分钟</p><p class="stop-cost">—</p></div></li>
+<li class="stop"><p class="stop-t"><time>10:50</time></p><div class="stop-b"><p class="stop-what">国际线 → 国内线</p><p class="stop-how"><span class="ico">巴</span>免费连络巴士，5 分钟，06:18–23:21</p><p class="stop-cost">免费</p></div></li>
+<li class="stop"><p class="stop-t"><time>11:10</time></p><div class="stop-b"><p class="stop-what">国内线 → 天神</p><p class="stop-how"><span class="ico">行</span>地铁空港线，11 分钟，两站</p><p class="stop-cost">¥260</p></div></li>
+<li class="stop key"><p class="stop-t"><time>06:15</time></p><div class="stop-b"><p class="stop-what">12/19 打车去国际线</p><p class="stop-how"><span class="ico">行</span>10–15 分钟；首班接驳车 06:18 赶不上 08:30 的飞机</p><p class="stop-cost">¥1,500–2,000</p></div></li>
+</ol></div>
+<p class="note warn">12/19 的 06:15 是硬时刻：08:30 起飞，国际线值机与安检按 90 分钟算，06:45 前必须到。接驳车 06:18 才发首班，走到站台再等车，时间不够。</p>
+</section><section class="band" id="daytrip"><p class="band-k">交通 · 三条常用线</p><h2 class="band-p">一段一段看</h2></section><div class="chains"><p class="chains-cap">下面四条覆盖这六天的主要移动：进城、太宰府、久留米、熊本。</p><article class="chain"><h3 class="chain-h">机场 → 天神</h3><div class="rail"><svg class="rail-svg" viewBox="0 0 12 100" preserveAspectRatio="none" aria-hidden="true"><line x1="6" y1="5" x2="6" y2="95"/></svg><div class="node start"><span class="dot"></span><div class="node-t"><b>福冈机场（国际线）</b><small>起点</small></div></div><div class="leg"><span class="leg-k">单程耗时</span><span class="leg-d">11 分钟 + 接驳 5 分钟</span><span class="leg-k">单程票价</span><span class="leg-f">¥260</span></div><div class="node end"><span class="dot"></span><div class="node-t"><b>天神</b><small>终点</small></div></div></div><dl class="chain-facts"><dt>具体线路</dt><dd>国际线坐免费连络巴士到国内线，换地铁空港线两站到天神</dd><dt>换乘点与要点</dt><dd>行李多时优先这条；打车约 ¥1,500–2,000，四个人分摊才划算</dd></dl></article><article class="chain"><h3 class="chain-h">天神 → 太宰府</h3><div class="rail"><svg class="rail-svg" viewBox="0 0 12 100" preserveAspectRatio="none" aria-hidden="true"><line x1="6" y1="5" x2="6" y2="95"/></svg><div class="node start"><span class="dot"></span><div class="node-t"><b>西铁福冈（天神）</b><small>起点</small></div></div><div class="leg"><span class="leg-k">单程耗时</span><span class="leg-d">约 35 分钟</span><span class="leg-k">单程票价</span><span class="leg-f">约 ¥600（待核实）</span></div><div class="node mid"><span class="dot"></span><div class="node-t"><b>西铁二日市</b><small>换乘</small></div></div><div class="node end"><span class="dot"></span><div class="node-t"><b>西铁太宰府</b><small>终点</small></div></div></div><dl class="chain-facts"><dt>具体线路</dt><dd>西铁天神大牟田线特急到西铁二日市，同站换太宰府线一站到西铁太宰府</dd><dt>换乘点与要点</dt><dd>特急不另收特急费；票价有 600／700 两种说法，按 600 先算</dd></dl></article><article class="chain"><h3 class="chain-h">博多 → 久留米</h3><div class="rail"><svg class="rail-svg" viewBox="0 0 12 100" preserveAspectRatio="none" aria-hidden="true"><line x1="6" y1="5" x2="6" y2="95"/></svg><div class="node start"><span class="dot"></span><div class="node-t"><b>博多</b><small>起点</small></div></div><div class="leg"><span class="leg-k">单程耗时</span><span class="leg-d">17 分钟</span><span class="leg-k">单程票价</span><span class="leg-f">¥1,630</span></div><div class="node end"><span class="dot"></span><div class="node-t"><b>久留米</b><small>终点</small></div></div></div><dl class="chain-facts"><dt>具体线路</dt><dd>九州新干线，自由席；在来线鹿児島本线约 1 小时、¥760</dd><dt>换乘点与要点</dt><dd>两种走法差 40 分钟、差 ¥870；带行李建议新干线</dd></dl></article><article class="chain"><h3 class="chain-h">久留米 → 熊本</h3><div class="rail"><svg class="rail-svg" viewBox="0 0 12 100" preserveAspectRatio="none" aria-hidden="true"><line x1="6" y1="5" x2="6" y2="95"/></svg><div class="node start"><span class="dot"></span><div class="node-t"><b>久留米</b><small>起点</small></div></div><div class="leg"><span class="leg-k">单程耗时</span><span class="leg-d">约 20 分钟</span><span class="leg-k">单程票价</span><span class="leg-f">¥2,530</span></div><div class="node end"><span class="dot"></span><div class="node-t"><b>熊本</b><small>终点</small></div></div></div><dl class="chain-facts"><dt>具体线路</dt><dd>九州新干线自由席；在来线约 1 小时 15 分、¥1,310</dd><dt>换乘点与要点</dt><dd>熊本城 09:00 开门，08:30 这班到得刚好</dd></dl></article></div><section class="band" id="stay"><p class="band-k">住宿 · 三处</p><h2 class="band-p">住哪儿</h2></section><section class="card"><h2>三处落脚，各管一段</h2>
+<dl>
+<dt>12/14–12/15（2 晚）里士满天神西通</dt>
+<dd>天神西通，步行到天神地下街几分钟。这两天的行程都在西边：机场、太宰府、屋台、灯饰，全部不用经过博多。</dd>
+<dt>12/16–12/17（2 晚）久留米 · 酒店待确认</dt>
+<dd>久留米站在福冈与熊本中间，往北 17 分钟、往南 20 分钟。市区住宿比天神便宜一档，代价是晚上没什么可逛。</dd>
+<dt>12/18（1 晚）机场附近 · 酒店待确认</dt>
+<dd>只为第二天 06:15 出门。选国内线一侧、步行或一班接驳车能到的地方；不要选还要换乘的。</dd>
+</dl>
+<p class="note info">三处的具体房型与价格都还没定：久留米和机场附近这两家你没说名字，页里只写了位置要求，订好后替换即可。</p>
+</section><section class="band" id="eat"><p class="band-k">餐食 · 还没定</p><h2 class="band-p">吃，先空着</h2></section><section class="card"><h2>每天三顿，位置留着</h2>
+<p>餐食没有预约，也不建议为了一顿饭锁死行程。下面只标出「哪一顿必须在哪一带吃」，其余到了再定。</p>
+<div class="table-wrap"><table><caption>按天排的餐食位置（全部未定）</caption>
+<thead><tr><th>日期</th><th>必须在哪一带</th><th>可考虑</th></tr></thead>
+<tbody>
+<tr><td>12/14</td><td>天神、中洲</td><td>天神地下街；晚上中洲屋台</td></tr>
+<tr><td>12/15</td><td>太宰府表参道、天神</td><td>梅枝饼；晚上天神或中洲</td></tr>
+<tr><td>12/16</td><td>久留米站前</td><td>久留米拉面（豚骨发源地）</td></tr>
+<tr><td>12/17</td><td>熊本城彩苑、久留米</td><td>城彩苑午餐；晚上回久留米吃</td></tr>
+<tr><td>12/18</td><td>久留米、机场</td><td>机场国内线餐厅或便利店</td></tr>
+<tr><td>12/19</td><td>机场</td><td>安检前买；06:30 前后开门的店不多</td></tr>
+</tbody></table></div>
+<p class="note warn">12/19 早餐不要指望机场：06:35 到、08:30 起飞，先过安检，进去再买。屋台多为现金，第一晚备好零钱。</p>
+</section><section class="band" id="dusk"><p class="band-k">日落与灯饰</p><h2 class="band-p">天黑得早</h2></section><section class="card"><h2>五点多就黑，行程怎么让</h2>
+<p>12 月中旬福冈日落约在 17:10。这个时间点决定了每天的收尾：户外景点最晚 16:30 结束，之后接灯饰或晚饭。</p>
+<dl>
+<dt>受影响最大的一天</dt><dd>12/16 久留米：城跡与庭园都是户外，16:30 前看完</dd>
+<dt>正好接上的一天</dt><dd>12/15 天神：太宰府 14:30 回，18:00 天神中央公园灯饰</dd>
+<dt>没有灯饰的一天</dt><dd>12/18 机场：没有逛街的地方，晚饭后早点睡，第二天 05:50 起</dd>
+</dl>
+<p class="note">灯饰的具体会期与点灯时间每年略有出入，出发前用官方页面确认一次。</p>
+</section><section class="band" id="tips"><p class="band-k">实测经验与避坑</p><h2 class="band-p">别踩这几个坑</h2></section><h2>实测经验与避坑</h2>
+  <p>小红书站内搜索需要登录，网页端只能看到空白结果页，笔记原文这次没抓到。下面这些来自公开可检索的同类笔记与游记（多家是小红书同款内容的转载），标注了出处，当作参考而不是定论。</p>
+  <ol class="findings">
+    <li><strong>落地别跟着人流出错门。</strong>从到达厅找「国内线连络」标识，走到 A2／A3 口坐免费接驳车，再接地铁，是国际线进城最稳的走法<a class="c-a" href="#src-21">[21]</a>。</li>
+    <li><strong>网红面包店排队一小时不值。</strong>有笔记写工作日上午 10:00 到 Pain Stock、11:13 才买到，评价是「排队一个多小时真没必要」；同一篇还提醒咖啡与面包分开排队、先买咖啡要留好小票<a class="c-a" href="#src-21">[21]</a>。</li>
+    <li><strong>屋台不卖生冷食物。</strong>中洲屋台的菜单以拉面、关东煮、串烧为主，生食基本没有，肠胃弱也能吃<a class="c-a" href="#src-22">[22]</a>。</li>
+    <li><strong>太宰府从天神坐西铁约 35 分钟。</strong>半日足够，本殿已恢复正面参拜；网上很多「还在整修」的旧攻略可以忽略<a class="c-a" href="#src-9">[9]</a>。</li>
+    <li><strong>福冈市美术馆的草间弥生南瓜在馆外。</strong>只看南瓜不用买票，入馆约 <span class="nw">¥200</span><a class="c-a" href="#src-22">[22]</a>；12/17 下午想换室内行程可以放这里。</li>
+    <li><strong>机场直达巴士完全无现金。</strong>只能刷交通卡或感应信用卡，现金乘客会被请下车<a class="c-a" href="#src-8">[8]</a>。</li>
+  </ol>
+  <div class="note info"><p>这些笔记的日期在 2025-12 到 2026-11 之间，价格与营业时间可能已经变了；凡是和官方页面冲突的，以官方为准。</p></div></section><section class="band" id="budget"><p class="band-k">预算 · 估算</p><h2 class="band-p">花多少</h2></section><section class="card"><h2>六天五晚，按 ¥8,500 上下估</h2>
+<div class="table-wrap"><table><caption>分项预算 · 人民币（住宿与餐饮为估算）</caption>
+<thead><tr><th>项目</th><th>说明</th><th>金额</th></tr></thead>
+<tbody>
+<tr><td>机票</td><td>往返含税</td><td>≈ ¥2,500</td></tr>
+<tr><td>住宿</td><td>5 晚：天神 2 晚较贵、久留米 2 晚较便宜、机场 1 晚居中，按平均 ¥650／晚</td><td>≈ ¥3,250</td></tr>
+<tr><td>城际交通</td><td>新干线 4 段 + 地铁与西铁</td><td>≈ ¥1,100</td></tr>
+<tr><td>门票</td><td>九州国立博物馆、熊本城</td><td>≈ ¥100</td></tr>
+<tr><td>餐饮</td><td>6 天，按 ¥250／天；未定，浮动最大</td><td>≈ ¥1,500</td></tr>
+</tbody></table></div>
+<p class="note warn">住宿是最大变量：三处都还没订，¥650／晚只是把天神、久留米、机场三档平均下来的假设，不是报价。</p>
+</section><section class="band" id="visa"><p class="band-k">签证与入境</p><h2 class="band-p">手续</h2></section><h2>签证与入境</h2>
+  <p>中国大陆护照赴日旅游必须提前办签，没有免签或落地签。距 12/14 只剩两周出头，本周内送签才稳妥。</p>
+  <dl>
+    <dt>签证类型</dt><dd>短期滞在（个人单次旅游），有效期 3 个月，停留 15 天或 30 天，由领馆按行程定</dd>
+    <dt>办理渠道</dt><dd>只能经日本使领馆指定的代办社，个人不能直接递签；机酒通常由代办社代订</dd>
+    <dt>办理时间</dt><dd>观光约 5 个工作日，不含代办周转与周末</dd>
+    <dt>费用</dt><dd>单次约 <span class="nw">¥715</span>、多次约 <span class="nw">¥1,430</span>（2026-09-25 资料；日本自 2026-07-01 起把单次签证费调至 15,000 日元）</dd>
+    <dt>核心材料</dt><dd>护照（有效期 ≥6 个月、2 页空白）、白底彩照 3.5×4.5 cm、申请表、在职证明与营业执照、资产证明（银行流水可电子版）、行程与机酒</dd>
+    <dt>电子签</dt><dd>2026 年起单次旅游签全面推行 eVisa，微信扫码生成电子签页，入境时需联网出示</dd>
+  </dl>
+  <h3>入境与海关</h3>
+  <ul>
+    <li><strong>Visit Japan Web：</strong>出发前填好入境审查与海关申报，生成二维码；福冈机场可用共同自助通关机。</li>
+    <li><strong>航站楼结构：</strong>国际线没有地铁，要坐免费接驳车到国内线；12/14 进城也可以直接坐 <span class="nw">¥400</span> 的直达巴士。</li>
+    <li><strong>海关：</strong>现金等值超过 100 万日元需申报；肉制品、水果、蔬菜禁止携带；免税品保留小票。</li>
+    <li><strong>离境：</strong>12/18 是早班机，务必前一晚在线值机、选好座位，柜台只处理托运。</li>
+  </ul></section><section class="band" id="practical"><p class="band-k">实用信息</p><h2 class="band-p">到了之后</h2></section><h2>实用信息</h2>
+  <dl>
+    <dt>交通卡</dt><dd>Suica、ICOCA 在福冈地铁与 JR 都能用；带感应功能的信用卡可直接刷闸机</dd>
+    <dt>地铁一日券</dt><dd><span class="nw">¥640</span>，与信用卡感应单日封顶同价；一天坐三次以上才划算<a class="c-a" href="#src-17">[17]</a></dd>
+    <dt>取现</dt><dd>7-Eleven ATM 支持银联，建议备 <span class="nw">¥3–5</span> 万现金，屋台多为现金</dd>
+    <dt>移动支付</dt><dd>PayPay 普及；药妆店、百货常见支付宝与微信；机场直达巴士完全无现金</dd>
+    <dt>常用 App</dt><dd>Google Maps、乘换案内、Visit Japan Web、Tabelog、中国领事</dd>
+    <dt>紧急电话</dt><dd>警察 110、消防急救 119、海难 118</dd>
+    <dt>中国驻福冈总领事馆</dt><dd>福冈市中央区地行浜 1-3-3，总机 092-713-1121，领事保护 092-753-6483</dd>
+  </dl>
+  <h3>出发前核对</h3>
+  <ul class="check">
+    <li>签证出签并保存电子签页</li>
+    <li>三处住宿分别确认：天神 2 晚、久留米 2 晚、机场 1 晚</li>
+    <li>12/18 打车预约或确认地铁首班时间</li>
+    <li>Visit Japan Web 填好入境与海关</li>
+    <li>手机开通国际漫游或买 eSIM</li>
+    <li>带 <span class="nw">¥3–5</span> 万现金与银联卡</li>
+    <li>12/17 晚上打包好行李</li>
+  </ul></section><section class="band" id="todo"><p class="band-k">待现场核实</p><h2 class="band-p">还没钉死的</h2></section><section class="card todo"><h2>九件还没钉死的事</h2>
+<ol class="findings">
+<li><strong>久留米住哪家。</strong>只知道在久留米，酒店名未定；订的时候优先站前步行圈。</li>
+<li><strong>机场附近住哪家。</strong>12/18 一晚，要求只有一个：06:15 打车 10 分钟内到国际线。</li>
+<li><strong>餐食全部未定。</strong>页里只标了「哪一顿在哪一带」，没有预约任何一家。</li>
+<li><strong>太宰府票价。</strong>600 与 700 两种说法，预算按 600 算，现场售票机为准。</li>
+<li><strong>西铁天神 → 太宰府的班次。</strong>特急到二日市换乘，具体发车时刻出发前查一次。</li>
+<li><strong>久留米 → 熊本的新干线班次。</strong>08:30 这班是按「20 分钟到」倒推的，实际班次未查。</li>
+<li><strong>天神中央公园灯饰会期。</strong>12/15 晚上是否在点灯，需当天确认。</li>
+<li><strong>12/19 打车。</strong>清晨机场酒店门口是否有车，建议前一晚请前台预约。</li>
+<li><strong>行李寄存。</strong>12/16、12/18 两次搬家都涉及行李，退房后能否寄存需入住时确认。</li>
+</ol>
+<p class="note">这张单子每次改动行程都会变，出发前一周再核一遍。</p>
+</section><section class="band" id="sources"><p class="band-k">来源与核实日期</p><h2 class="band-p">从哪儿来</h2></section><section class="card"><h2>来源</h2><p>官方来源标 <span class="badge o">官方</span>，作者说法与游记标 <span class="badge a">作者</span>。带日期的为资料发布或核实日期，票价与班次仍以现场为准。</p><ol class="src"><li class="s" id="src-1"><span class="s-n">1</span><div><span class="badge o">官方</span><a class="s-t" href="https://www.westjr.co.jp/global/sc/ticket/pass/hakatakokura/">JR 西日本 山阳新干线单程车票（博多—小仓）¥1,600</a><div class="s-m">限外国护照与短期滞在资格</div></div></li>
+<li class="s" id="src-2"><span class="s-n">2</span><div><span class="badge o">官方</span><a class="s-t" href="https://www.pac-group.net/doc/nishitetsu_01.pdf">西铁 博多—福冈机场—太宰府 路线单页（PDF）</a><div class="s-m">博多始发 18 班、机场—太宰府 ¥500、博多—太宰府 ¥600，未标日期</div></div></li>
+<li class="s" id="src-3"><span class="s-n">3</span><div><span class="badge o">官方</span><a class="s-t" href="https://kanko-itoshima.jp/in-itoshima">糸岛市观光协会 市内交通页</a><div class="s-m">路线巴士单程 ¥200 定额、班次稀少</div></div></li>
+<li class="s" id="src-4"><span class="s-n">4</span><div><span class="badge o">官方</span><a class="s-t" href="https://www.jorudan.co.jp/time/to/%E5%8D%9A%E5%A4%9A_%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF/">Jorudan 博多 → 福冈机场 地铁空港线时刻表</a><div class="s-m">博多首班 05:50、05:55 到</div></div></li>
+<li class="s" id="src-5"><span class="s-n">5</span><div><span class="badge o">官方</span><a class="s-t" href="https://www.gofukuoka.jp/topics/?id=706">福冈市观光官网 圣诞活动页</a><div class="s-m">会场与会期 2026</div></div></li>
+<li class="s" id="src-6"><span class="s-n">6</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://watabi.org/articles/fukuoka-airport-access-guide">福冈机场国际线巴士与接驳车时刻（watabi）</a><div class="s-m">接驳车 06:18–23:21，2026-11-13</div></div></li>
+<li class="s" id="src-7"><span class="s-n">7</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://www.icn-info.co.kr/zh/travel/fukuoka-airport-transfer">福冈机场到博多、天神交通对比（icn-info）</a><div class="s-m">巴士 ¥400、地铁 ¥260、机场站首班 05:43</div></div></li>
+<li class="s" id="src-8"><span class="s-n">8</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://theluns.com/?p=15182">福冈机场国际线进城实测（theluns）</a><div class="s-m">2026-09-21</div></div></li>
+<li class="s" id="src-9"><span class="s-n">9</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://heywakeup.com.tw/dazaifu">太宰府交通与票价（heywakeup）</a><div class="s-m">旅人巴士 ¥800（IC ¥780）、西铁 ¥480，2026-10-28</div></div></li>
+<li class="s" id="src-10"><span class="s-n">10</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://picnicstory.tw/fukuoka-dazaifu-train-bus-guide">太宰府旅人巴士乘车位置与回程动线（picnicstory）</a><div class="s-m">1 楼 11 号上车、2 楼下车，2026-10-07</div></div></li>
+<li class="s" id="src-11"><span class="s-n">11</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://uptogo.com.tw/?p=1919095">太宰府直达巴士 ¥700、机场 ¥600（uptogo）</a><div class="s-m">2026-07-03</div></div></li>
+<li class="s" id="src-12"><span class="s-n">12</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://uptogo.com.tw/%e6%97%85%e9%81%8a/%e5%8d%9a%e5%a4%9a%e5%88%b0%e9%96%80%e5%8f%b8%e6%b8%af%e5%a4%9a%e5%b0%91%e9%8c%a2%ef%bc%9f/">博多到门司港交通与票价（uptogo）</a><div class="s-m">2026-07-13</div></div></li>
+<li class="s" id="src-13"><span class="s-n">13</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://tenjo.tw/?p=140716">博多—小仓 三种交通票价与耗时对比（tenjo）</a><div class="s-m">2026-09-27</div></div></li>
+<li class="s" id="src-14"><span class="s-n">14</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://www.linego.me/news/5564">糸岛二见浦夫妇岩交通（linego）</a><div class="s-m">2026-08-07</div></div></li>
+<li class="s" id="src-15"><span class="s-n">15</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://todolist-japan.com/zh/itoshima-transportation/">糸岛交通 2026 整理（todolist-japan）</a><div class="s-m">2026-04-04 改点与站名变更，2026-07-17</div></div></li>
+<li class="s" id="src-16"><span class="s-n">16</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://kyushu-love.com/?p=8640">芥屋大门游览船营运期（kyushu-love）</a><div class="s-m">12 月至 3 月停航，2026-09-20</div></div></li>
+<li class="s" id="src-17"><span class="s-n">17</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://heywakeup.com.tw/fukuoka-transport/">福冈机场到市区交通、一日券与感应支付（heywakeup）</a><div class="s-m">2026-10-26</div></div></li>
+<li class="s" id="src-18"><span class="s-n">18</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://heywakeup.com.tw/fukuoka-winter-weather">福冈 12 月气候与日落（heywakeup）</a><div class="s-m">12/1 日落 17:10，2026-11-24</div></div></li>
+<li class="s" id="src-19"><span class="s-n">19</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://www.jathao.com/2020/06/fukuoka-public-transport.html">福冈交通与优惠券总整理（jathao）</a><div class="s-m">2026-11-15</div></div></li>
+<li class="s" id="src-20"><span class="s-n">20</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://kuniicorp.com/?p=13284">福冈圣诞市集 2026 会场与会期（kuniicorp）</a><div class="s-m">2026-11-08</div></div></li>
+<li class="s" id="src-21"><span class="s-n">21</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://m.ctrip.com/webapp/you/community/detail?articleId=237778878">携程社区「一些福冈大实话」</a><div class="s-m">落地动线与排队实测，2025-12-07</div></div></li>
+<li class="s" id="src-22"><span class="s-n">22</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://m.ctrip.com/webapp/you/community/detail?articleId=327840444">携程社区「第一次去福冈 4 天 3 晚」</a><div class="s-m">屋台与美术馆信息，2026-06-27</div></div></li>
+<li class="s" id="src-23"><span class="s-n">23</span><div><span class="badge a">作者说法</span><a class="s-t" href="https://japaneventsguide.com/zh-TW/blog/fukuoka-complete-guide-2026">福冈交通与九州当日往返整理（japaneventsguide）</a><div class="s-m">2026-09-05</div></div></li><li class="s" id="src-24"><span class="s-n">24</span><div><div class="s-t">久留米市观光官网 · 交通</div><div class="s-m">博多新干线 17 分、熊本 20 分；<a href="https://welcome-kurume.com/tw/access">welcome-kurume.com/tw/access</a></div></div></li>
+<li class="s" id="src-25"><span class="s-n">25</span><div><div class="s-t">Trip.com · 久留米到熊本交通</div><div class="s-m">新干线 ¥2,530／约 15 分，在来线 ¥1,310／约 1 小时 15 分；<a href="https://hk.trip.com/transport/station/kurume-station-to-kumamoto-station.html">hk.trip.com</a></div></div></li>
+<li class="s" id="src-26"><span class="s-n">26</span><div><div class="s-t">LikeJapan · 久留米一日游</div><div class="s-m">博多→久留米 新干线 ¥1,630／17 分、鹿児島本线 ¥760／约 1 小时；<a href="https://www.likejapan.com?p=119282/">likejapan.com</a></div></div></li>
+<li class="s" id="src-27"><span class="s-n">27</span><div><div class="s-t">Nick · 久留米当日往返据点</div><div class="s-m">久留米往福冈、熊本、柳川都在半小时左右，住宿比福冈便宜；熊本城 ¥800；<a href="https://www.nick0921.com/post/kumamoto-kurume-where-to-stay-kumamoto-castle">nick0921.com</a></div></div></li>
+<li class="s" id="src-28"><span class="s-n">28</span><div><div class="s-t">Uptogo · 博多到太宰府交通</div><div class="s-m">旅人巴士 700 日圆、约 40–45 分（本次改走西铁）；<a href="https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8D%9A%E5%A4%9A%E6%80%8E%E9%BA%BC%E5%8E%BB%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BB%BF%E5%AE%AE%EF%BC%9F">uptogo.com.tw</a></div></div></li></ol></section>
+<script>
+
+(function(){
+  document.documentElement.classList.add('js');
+  var bar=document.getElementById('progbar');
+  var hero=document.querySelector('.hero');
+  var top=document.getElementById('topbar');
+  function onScroll(){
+    var doc=document.documentElement;
+    var max=doc.scrollHeight-window.innerHeight;
+    var y=window.pageYOffset||doc.scrollTop||0;
+    if(bar) bar.style.width=(max>0?(y/max*100):0)+'%';
+    if(hero){
+      var hh=hero.offsetHeight||1, p=Math.min(1,y/hh);
+      hero.style.opacity=String(1-p*0.85);
+      hero.style.transform='translateY('+(-p*48).toFixed(1)+'px)';
+      if(top) top.classList.toggle('solid',y>hh*0.55);
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+  var reduce=false;
+  try{reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  var els=document.querySelectorAll('.band,.tl-item,.card,.chain,.chains');
+  if(!reduce && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{rootMargin:'0px 0px -10% 0px',threshold:0.06});
+    Array.prototype.forEach.call(els,function(el){io.observe(el);});
+  }else{
+    Array.prototype.forEach.call(els,function(el){el.classList.add('in');});
+  }
+  var btn=document.getElementById('themeBtn');
+  var order=['auto','light','dark'], label={auto:'自动',light:'浅色',dark:'深色'}, i=0;
+  try{var s=localStorage.getItem('fk-theme'); if(s&&order.indexOf(s)>=0) i=order.indexOf(s);}catch(e){}
+  function apply(){
+    document.documentElement.setAttribute('data-theme',order[i]);
+    if(btn) btn.textContent=label[order[i]];
+    try{localStorage.setItem('fk-theme',order[i]);}catch(e){}
+  }
+  apply();
+  if(btn) btn.addEventListener('click',function(){ i=(i+1)%3; apply(); });
+})();
+
+
+</script>
+</body>
+</html>
